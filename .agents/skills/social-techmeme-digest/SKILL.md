@@ -47,7 +47,7 @@ For each post, format the heading exactly as `## [post title](post url) (source)
 
 Use the exact source post title and exact source comment text. Do not summarize, paraphrase, clean up, normalize punctuation, shorten, or add filler labels like `top level`. Preserve casing, punctuation, emoji, spelling, and quoting exactly as shown in the source.
 
-Encode straight double quotes as `&#34;`, apostrophes as `&#39;`, and literal three-period sequences as `&#46;&#46;&#46;` in quoted titles and comments so Hugo preserves source punctuation. After building, compare rendered link text (including `<br>` line breaks) with the original source text.
+Encode straight double quotes as `&#34;`, apostrophes as `&#39;`, and literal three-period sequences as `&#46;&#46;&#46;` in quoted titles and comments so Hugo preserves source punctuation. For comments with consecutive spaces, wrap the exact comment text in `<span style="white-space: pre-wrap">...</span>` inside the Markdown link so HTML does not collapse those spaces. After building, compare rendered link text (including `<br>` line breaks and consecutive spaces) with the original source text.
 
 Use only top-level comments from the source post. Do not use replies, nested comments, or Blind recomments. Each post must include at least 3 top-level comments in the summary.
 
