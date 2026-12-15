@@ -19,6 +19,7 @@ Create a fresh Markdown summary note for one article from the latest issue of a 
 6. Create the note scaffold with the bundled script.
 7. Write the summary into that file.
 8. If requested, commit and push only the new note.
+9. If requested and authorized by the caller, send a concise Telegram notification to the dedicated `ai-digest` topic (`AI Digest`) after the push succeeds.
 
 ## Resolve Inputs
 
@@ -78,6 +79,21 @@ Create a fresh Markdown summary note for one article from the latest issue of a 
 - If the current branch has no upstream, use `git push -u origin HEAD`.
 - Do not stage, commit, or revert unrelated changes.
 
+## Telegram Notification
+
+Only when the caller explicitly requests and authorizes delivery, use [$telegram-notifier](/Users/dlcc/github/ndoli/.agents/skills/telegram-notifier/SKILL.md) after `git push` succeeds so the published link resolves once Cloudflare Pages builds. The notifier lives in `ndoli`, not this repository, so always use that absolute skill path. Never infer Telegram authorization merely because a run is unattended.
+
+- Route to `--topic ai-digest` (`AI Digest`) using `--format markdown`.
+- Title format (no literal Markdown bold markers; the notifier bolds the title):
+  - Single note: `AI Digest: <note title without trailing " Summary">`
+  - Multi-note run (e.g., social briefings): `AI Digest: Social Briefings (YYYY-MM-DD)`
+- Resolve the exact live URL under `https://ai-digest.derricklin.net` from Hugo (`hugo list all` matching the created file path, or `postlist.json` from a local `hugo` build).
+- Compose a concise, mobile-friendly Markdown notification (do not paste full articles, raw frontmatter, code dumps, or Hugo `\\$` escapes; use plain `$` in Telegram):
+  - Include a brief source/tag line (with the original source URL link when the note has one).
+  - Include 3-5 concise bullet takeaways capturing the main idea and why it matters (for multi-note social briefings, list the selected headline links per note instead of dumping verbatim comment threads).
+  - End with the live site link (`[Read on AI Digest](https://ai-digest.derricklin.net/<section>/<slug>/)`).
+- Run `--dry-run` on the exact message before sending. Confirm the notifier reports every chunk sent. If Telegram delivery fails, preserve the pushed commit and report the failure clearly.
+
 ## Final Checks
 
 - Confirm the note is in the requested output directory.
@@ -86,3 +102,4 @@ Create a fresh Markdown summary note for one article from the latest issue of a 
 - Confirm the file is new and not a duplicate of an existing issue and article summary.
 - Confirm any literal dollar amounts in the note body use `\\$` in the Markdown source.
 - If git publish was requested, confirm the commit and push succeeded.
+- If Telegram notification was requested, confirm it ran after git push using `--topic ai-digest` and reported every chunk sent.

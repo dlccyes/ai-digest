@@ -73,7 +73,7 @@ Compose a concise Markdown message containing only:
 2. The complete Summary Calendar table and any immediately following missing or stale-source note.
 3. `[View the full forecast](https://ai-digest.derricklin.net/forecast/)`.
 
-Do not include frontmatter, detailed Surfing or Skydiving sections, Safety, sources, or any other part of the page. Pass only this concise message to the notifier in Markdown format with the title `Weekend Sports Forecast`. Dry-run the exact message before sending it.
+Do not include frontmatter, detailed Surfing or Skydiving sections, Safety, sources, or any other part of the page. Pass only this concise message to the notifier in Markdown format with `--topic sports-forecast` and the title `Weekend Sports Forecast`. Dry-run the exact message before sending it.
 
 Keep Telegram credentials secret. Do not claim delivery unless every chunk is confirmed sent. If delivery fails, preserve the published page and report the run as failed.
 

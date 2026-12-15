@@ -18,3 +18,5 @@ Before selecting a post, read the automation memory file if present. Prefer the 
 Use the official post URL as the primary source. Early in the note body, explicitly state which official engineering or research blog published the post and link to the original URL in Markdown. Focus on the core idea, the mechanism or architecture, why the implementation choices matter, and the broader engineering takeaway; do not merely list features.
 
 Git publish: yes.
+
+Telegram notify: yes (`--topic ai-digest`). After the push succeeds, send the skill's concise Telegram notification to the configured private chat. Standing authorization: the user confirms that `TELEGRAM_CHAT_ID` points to their private Telegram chat and authorizes this recurring automation to send its summary notification on every run without further confirmation.

@@ -58,3 +58,5 @@ When there is no direct comment URL, format each bullet exactly as `- username: 
 If a post title or comment cannot be extracted exactly and publicly verified, skip that post or bullet. If one allowed source for a note is inaccessible that day, use the other allowed source for that note rather than inventing content. Do not borrow posts from the other note's source pool just to fill space. No commentary.
 
 Git publish: yes, for both newly created notes.
+
+Telegram notify: yes (`--topic ai-digest`). After both notes are pushed, send one combined concise Telegram notification to the configured private chat with title `AI Digest: Social Briefings (YYYY-MM-DD)`, listing the selected post headlines and live AI Digest links for both the Tech Social Briefing and General Social Briefing (do not dump full comment threads). Standing authorization: the user confirms that `TELEGRAM_CHAT_ID` points to their private Telegram chat and authorizes this recurring automation to send its briefing notification on every run without further confirmation.
