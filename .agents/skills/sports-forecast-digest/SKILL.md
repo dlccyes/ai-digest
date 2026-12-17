@@ -65,7 +65,7 @@ When git publishing is requested, commit and push only the refreshed forecast pa
 
 ## Telegram Highlight
 
-Only when the caller explicitly requests and authorizes delivery, use [$telegram-notifier](/Users/dlcc/github/ndoli/.agents/skills/telegram-notifier/SKILL.md). The notifier lives in `ndoli`, not this repository, so always use that absolute skill path.
+Only when the caller explicitly requests and authorizes delivery, use the shared `telegram-notifier` skill.
 
 Compose a concise Markdown message containing only:
 

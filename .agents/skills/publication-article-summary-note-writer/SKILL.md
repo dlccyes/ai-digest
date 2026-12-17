@@ -81,7 +81,7 @@ Create a fresh Markdown summary note for one article from the latest issue of a 
 
 ## Telegram Notification
 
-Only when the caller explicitly requests and authorizes delivery, use [$telegram-notifier](/Users/dlcc/github/ndoli/.agents/skills/telegram-notifier/SKILL.md) after `git push` succeeds so the published link resolves once Cloudflare Pages builds. The notifier lives in `ndoli`, not this repository, so always use that absolute skill path. Never infer Telegram authorization merely because a run is unattended.
+Only when the caller explicitly requests and authorizes delivery, use the shared `telegram-notifier` skill after `git push` succeeds so the published link resolves once Cloudflare Pages builds. Never infer Telegram authorization merely because a run is unattended.
 
 - Route to `--topic ai-digest` (`AI Digest`) using `--format markdown`.
 - Title format (no literal Markdown bold markers; the notifier bolds the title):
