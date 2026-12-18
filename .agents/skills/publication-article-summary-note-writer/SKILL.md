@@ -83,15 +83,24 @@ Create a fresh Markdown summary note for one article from the latest issue of a 
 
 Only when the caller explicitly requests and authorizes delivery, use the shared `telegram-notifier` skill after `git push` succeeds so the published link resolves once Cloudflare Pages builds. Never infer Telegram authorization merely because a run is unattended.
 
+- **Public vs. private boundary (mandatory)**: Keep the published Markdown note in `ai-digest` completely public, neutral, and free of private personal data. Perform personal-context filtering and commentary **only** in the private Telegram notification.
 - Route to `--topic ai-digest` (`AI Digest`) using `--format markdown`.
 - Title format (no literal Markdown bold markers; the notifier bolds the title):
   - Single note: `AI Digest: <note title without trailing " Summary">`
   - Multi-note run (e.g., social briefings): `AI Digest: Social Briefings (YYYY-MM-DD)`
 - Resolve the exact live URL under `https://ai-digest.derricklin.net` from Hugo (`hugo list all` matching the created file path, or `postlist.json` from a local `hugo` build).
-- Compose a concise, mobile-friendly Markdown notification (do not paste full articles, raw frontmatter, code dumps, or Hugo `\\$` escapes; use plain `$` in Telegram):
-  - Include a brief source/tag line (with the original source URL link when the note has one).
-  - Include 3-5 concise bullet takeaways capturing the main idea and why it matters (for multi-note social briefings, list the selected headline links per note instead of dumping verbatim comment threads).
-  - End with the live site link (`[Read on AI Digest](https://ai-digest.derricklin.net/<section>/<slug>/)`).
+- **Investigate personal context before writing the notification** (skip any source unavailable in the current environment without failing the run):
+  - `~/github/ndoli` (`vida/`, `ai-notes/`, `Google/`, `ByteDance/`, `money/`, `career/`, `Travel/`, `sports/`): search both content and filenames (`rg`, excluding `assets/` and `.obsidian/`) for the digest's topics, companies, tools, hobbies, or policy/worldview themes; prefer the latest dated entries over older ones for current views, preferences, work focus, and stakes.
+  - `~/github/finalyzer-data/snapshots.json`: check relevant equity/holdings exposure.
+  - `~/github/dashboard/public/data/life.json` and `~/github/dashboard/public/data/recruiting.json`: check upcoming trips, deadlines, events, and recruiting ties.
+- **Filter for high signal and include the actual substance (never bare titles)**:
+  - Compose a concise, mobile-friendly Markdown notification (do not paste full articles, raw frontmatter, verbatim comment-thread dumps, code dumps, or Hugo `\\$` escapes; use plain `$` in Telegram; never include secrets such as passwords, OTPs, card numbers, PINs, KTN/Pass IDs, passport numbers, or tokens).
+  - Include a brief source/tag line (with the original source URL link when the note has one) and a short signal callout (e.g., `High signal`, `Moderate`, or `Low-signal day (N/M)` - openly call low-signal items/days rather than forcing relevance).
+  - For **multi-item digests** (e.g., social briefings): select only the genuinely high-signal items for the user's context, and summarize the skipped/low-signal items in one compact `Filtered out` line.
+  - For **each selected high-signal item** (or the main article in a single-note digest), include BOTH:
+    - **Key info**: the concrete high-signal facts, numbers, mechanisms, deadlines, or core reactions/arguments inline so the user gets the substance without clicking through (never just a title or link).
+    - **Value for you**: why it is high signal for the user specifically (grounded in their holdings, work, projects, hobbies, plans, or recorded views/preferences/opinions, including where it confirms, sharpens, or challenges their own stance, and what decision or calibration value it provides).
+  - End with the live site link(s) (`[Read on AI Digest](https://ai-digest.derricklin.net/<section>/<slug>/)`).
 - Run `--dry-run` on the exact message before sending. Confirm the notifier reports every chunk sent. If Telegram delivery fails, preserve the pushed commit and report the failure clearly.
 
 ## Final Checks
