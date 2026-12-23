@@ -47,7 +47,11 @@ For each post, format the heading exactly as `## [post title](post url) (source)
 
 Use the exact source post title and exact source comment text. Do not summarize, paraphrase, clean up, normalize punctuation, shorten, or add filler labels like `top level`. Preserve casing, punctuation, emoji, spelling, and quoting exactly as shown in the source.
 
-Encode straight double quotes as `&#34;`, apostrophes as `&#39;`, literal three-period sequences as `&#46;&#46;&#46;`, and each hyphen in runs of two or more as `&#45;` in quoted titles and comments so Hugo preserves source punctuation. For comments with consecutive spaces, wrap the exact comment text in `<span style="white-space: pre-wrap">...</span>` inside the Markdown link so HTML does not collapse those spaces. Escape Markdown formatting characters in displayed usernames, including literal underscores, so Hugo preserves the exact source username. After building, compare rendered usernames and link text (including `<br>` line breaks and consecutive spaces) with the original source text.
+Encode straight double quotes as `&#34;`, apostrophes as `&#39;`, literal three-period sequences as `&#46;&#46;&#46;`, and each hyphen in runs of two or more as `&#45;` in quoted titles and comments so Hugo preserves source punctuation. Escape Markdown formatting characters in displayed usernames, including literal underscores, so Hugo preserves the exact source username.
+
+For comments with consecutive spaces, wrap the exact text in `<span style="white-space: pre-wrap">...</span>` inside the Markdown link. Insert `<wbr>` between adjacent ordinary spaces (e.g. `a <wbr> b`). Hugo’s minifier collapses them even with `pre-wrap` or `&#32;`.
+
+Build locally with `hugo --minify`. Compare browser `innerText` for usernames and links against the source, including `<br>` line breaks and consecutive spaces. Repeat on both live pages before notifying.
 
 Use only top-level comments from the source post. Do not use replies, nested comments, or Blind recomments. Each post must include at least 3 top-level comments in the summary.
 
