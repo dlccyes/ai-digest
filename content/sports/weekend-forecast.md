@@ -1,151 +1,149 @@
 ---
 title: Weekend Forecast
 url: /forecast/
-date: 2026-12-22
+date: 2026-12-29
 tags: [forecast, surfing, skydiving]
 ---
 
-**Surf:** Skip both beaches. Cowell’s best reading, Sunday, December 27 at 11 AM PST, scores just 0.5/10 alone and 1/10 with an instructor. The estimated 5.8 ft faces exceed the 2.5 ft beginner limit. Capitola remains under an E. coli advisory.
+**Skip surfing at both beaches.** Cowell’s first scored window, Friday, January 1 at 11 AM PST, ties for best at just 0/10 alone and 0.5/10 with an instructor. The forecast calls for 7 ft faces against a 2.5 ft beginner limit. Capitola remains under an E. coli advisory.
 
-**Best jump:** Skydive California, Sunday, December 27 at 9 AM PST. Expect dry weather, 3 mph wind and 8 mph gusts. Confirm holiday hours before leaving. Monday’s only dry reading is at 9 AM, when the dropzone is normally closed.
+**Saturday, January 2 at 1 PM PST** looks best for a jump at [Skydive California](https://skydivecalifornia.com/contact/). Saturday is the only dry day at the dropzone. Expect 7 mph westerly wind, with gusts of 17 mph (NWS) or 23 mph (ECMWF). Confirm holiday hours and conditions with the dropzone before driving.
 
 ## Summary Calendar
 
-| | Friday, December 25 | Saturday, December 26 | Sunday, December 27 | Monday, December 28 |
+| | Friday, January 1 | Saturday, January 2 | Sunday, January 3 | Monday, January 4 |
 |---|---|---|---|---|
-| Morning | 🏄❌ ✈️❌ | 🏄❌ ✈️❌ | 🏄❌ ✈️✅ | 🏄❓ ✈️✅ |
-| Afternoon | 🏄❌ ✈️❌ | 🏄❌ ✈️❌ | 🏄❌ ✈️✅ | 🏄❓ ✈️❌ |
+| Morning | 🏄❌ ✈️❌ | 🏄❌ ✈️✅ | 🏄❌ ✈️❌ | 🏄❓ ✈️❌ |
+| Afternoon | 🏄❌ ✈️❌ | 🏄❌ ✈️✅ | 🏄❌ ✈️❌ | 🏄❓ ✈️❌ |
 
-Monday’s surf is unknown. Both wave forecasts end at 1 PM PST, before the 3 PM reading needed to score the day.
+Both wave forecasts end at 1 PM PST on Monday, January 4, before the 3 PM daylight sample, so the calculator cannot score Monday.
 
 ## Surfing
 
 ### Bottom Line
 
-**Skip both beaches Friday through Sunday, December 25–27, 2026.** Capitola’s E. coli O157 health advisory rules out water contact. Cowell’s estimated breaking faces are 4.7–5.9 ft against a 2.5 ft beginner limit. Monday, December 28 is unscored. Keep Capitola off the list until the county lifts the advisory.
+**Skip both beaches Friday through Sunday, January 1–3, 2027.** At Cowell, Friday and Saturday bring 5.6–7.2 ft breaking faces against a 2.5 ft beginner limit. On Sunday, shorebreak rules out 9 AM and strong onshore wind rules out every later reading. [Capitola’s E. coli O157 health advisory](https://www.scceh.com/NewHome/Programs/WaterResources/SurfaceWaterStewardship/WaterQualityMonitoring/BeachWaterBodyAdvisories.aspx) rules out water contact throughout the forecast unless the county lifts it.
 
-Cowell’s highest readings are **Sunday at 11 AM, 1 PM and 3 PM PST**, each **0.5/10 alone and 1/10 with an instructor**. Sunshine returns, but the faces are 5.8–5.9 ft. If the forecast storm arrives, the county’s 72-hour precaution also extends through Monday.
+Cowell’s **Friday 11 AM, Saturday 9 AM and Saturday 3 PM** readings all tie at **0/10 alone and 0.5/10 with an instructor**. Every other scored reading ties them. Sunday has no usable reading at either beach. Monday, January 4 is unscored, and the forecast rain would put it inside the county’s 72-hour precaution.
 
-[Monterey Canyon buoy 46236](https://www.ndbc.noaa.gov/data/realtime2/46236.txt) measured **63.9°F (17.7°C)** at **6:30 AM PST Tuesday, December 22**. This offshore reading is a water-temperature reference for all four days.
+[Monterey Canyon buoy 46236](https://www.ndbc.noaa.gov/data/realtime2/46236.txt) measured **64.2°F (17.9°C)** at **6:30 AM PST Tuesday, December 29, 2026**. Use this offshore reading as the water-temperature reference for all four days.
 
 ### Daily Tables
 
 Score is alone / with instructor; bold marks the day's best. % clean is the share of wave energy in the groundswell; the rest is shorter-period background that makes sets uneven (shown, not scored). Face is the estimated breaking face from groundswell. Tide in ft, ↗ rising, ↘ falling. Break is how far outside the foot of the steep beach face the wave breaks, the runway before it dumps; minus means it breaks on the face itself (shorebreak). Wind in mph: ↑ offshore, ⟷ cross-shore, ↓ onshore. Weather is °F at the beach with the sky: ☀️ sunny, 🌤️ mostly sunny, ⛅ partly sunny, 🌥️ mostly cloudy, ☁️ cloudy, 🌫️ fog, 🌧️ rain. ⚠️ cost one point, ❌ two or more; ▲▼ mark a fast change before the next reading.
 
-**Capitola: Fri Dec 25:** ❌ all day, alert
+**Capitola: Fri Jan 1:** ❌ all day, alert
 
-#### Cowell: Fri Dec 25
+#### Cowell: Fri Jan 1
 
-↓ SSW groundswell 3.6 ft @ 14–17 s, angled, 37–48% clean · sun 7:19 AM–4:57 PM
-
-| Time | Face | Tide | Break | Wind | Weather | Score |
-|---|---|---|---|---|---|---|
-| 9 AM | 5.5 ft too big❌ | 6.3 ↗ | +96 ft | 7 S ↓❌ | 54° ⛈️⚠️ | ❌ lightning |
-| 11 AM | 5.5 ft too big❌ | 6.4 ↘ ▼ | +87 ft | 8 S ↓❌ | 57° 🌧️❌ | **0 alone / 0.5 with instructor** |
-| 1 PM | 5.5 ft too big❌ | 4.1 ↘ ▼ | +202 ft | 6 S ↓❌ | 60° 🌧️❌ | **0 alone / 0.5 with instructor** |
-| 3 PM | 5.5 ft too big❌ | 0.7 ↘ | +354 ft | 6 S ↓❌ | 61° 🌧️❌ | **0 alone / 0.5 with instructor** |
-
-**Capitola: Sat Dec 26:** ❌ all day, alert
-
-#### Cowell: Sat Dec 26
-
-↓ SSW groundswell 2.9–3.1 ft @ 15 s, angled, 20–28% clean · sun 7:20 AM–4:58 PM
+↓ SSW groundswell 4.4–5.0 ft @ 15 s, angled, 33–62% clean · sun 7:21 AM–5:02 PM
 
 | Time | Face | Tide | Break | Wind | Weather | Score |
 |---|---|---|---|---|---|---|
-| 9 AM | 4.9 ft too big❌ | 5.3 ↗ | +107 ft | 15 S ↓❌ | 54° 🌧️❌ | **0 alone / 0.5 with instructor** |
-| 11 AM | 4.9 ft too big❌ | 6.2 ↗ | +60 ft | 20 S ↓❌ | 59° 🌧️❌ | **0 alone / 0.5 with instructor** |
-| 1 PM | 4.8 ft too big❌ | 5.0 ↘ ▼ | +109 ft | 23 SSW ↓❌ | 61° 🌧️❌ | **0 alone / 0.5 with instructor** |
-| 3 PM | 4.7 ft too big❌ | 2.1 ↘ | +251 ft | 23 SSW ↓❌ | 61° 🌧️❌ | **0 alone / 0.5 with instructor** |
+| 9 AM | 7.2 ft too big❌ | 2.9 ↘ ▼ | +372 ft | 9 E ⟷❌ | 52° ⛈️⚠️ | ❌ lightning |
+| 11 AM | 7.0 ft too big❌ | 1.1 ↘ | +447 ft | 13 E ⟷❌ | 55° 🌧️❌ | **0 alone / 0.5 with instructor** |
+| 1 PM | 6.8 ft too big❌ | 0.5 ↗ | +433 ft | 12 SSE ↓❌ | 56° 🌧️❌ | **0 alone / 0.5 with instructor** |
+| 3 PM | 6.5 ft too big❌ | 1.2 ↗ | +407 ft | 12 SSE ↓❌ | 56° 🌧️❌ | **0 alone / 0.5 with instructor** |
 
-**Capitola: Sun Dec 27:** ❌ all day, alert
+**Capitola: Sat Jan 2:** ❌ all day, alert
 
-#### Cowell: Sun Dec 27
+#### Cowell: Sat Jan 2
 
-↓ SSW groundswell 3.7–3.9 ft @ 14 s, angled, 65–74% clean · sun 7:20 AM–4:59 PM
+↓ SSW groundswell 3.7–5.0 ft @ 14 s, angled, 59–66% clean · sun 7:21 AM–5:03 PM
 
 | Time | Face | Tide | Break | Wind | Weather | Score |
 |---|---|---|---|---|---|---|
-| 9 AM | 5.7 ft too big❌ | 4.0 ↗ | +216 ft | 3 NE ↑ | 51° 🌧️❌ | 0 alone / 0.5 with instructor |
-| 11 AM | 5.8 ft too big❌ | 5.4 ↗ | +160 ft | 3 ENE ⟷⚠️ | 58° ☀️ | **0.5 alone / 1 with instructor** |
-| 1 PM | 5.9 ft too big❌ | 5.3 ↘ ▼ | +169 ft | 3 ENE ⟷⚠️ | 60° ☀️ | **0.5 alone / 1 with instructor** |
-| 3 PM | 5.8 ft too big❌ | 3.2 ↘ | +268 ft | 3 ENE ⟷⚠️ | 61° ☀️ | **0.5 alone / 1 with instructor** |
+| 9 AM | 7.2 ft too big❌ | 3.6 ↘ ▼ | +331 ft | 12 NW ↑⚠️ | 51° 🌧️❌ | **0 alone / 0.5 with instructor** |
+| 11 AM | 7.1 ft too big❌ ▼ | 1.5 ↘ | +437 ft | 14 NW ↑⚠️ | 56° 🌧️❌ | **0 alone / 0.5 with instructor** |
+| 1 PM | 6.4 ft too big❌ ▼ | 0.1 ↘ | +412 ft | 13 WNW ↑⚠️ | 58° 🌧️❌ | **0 alone / 0.5 with instructor** |
+| 3 PM | 5.6 ft too big❌ | 0.4 ↗ | +361 ft | 13 WNW ↑⚠️ | 58° 🌧️❌ | **0 alone / 0.5 with instructor** |
 
-#### Capitola: Mon Dec 28
+**Capitola: Sun Jan 3:** ❌ all day, alert
 
-❓ No full-day wave calculation. The continuing county health advisory independently rules out surfing unless lifted.
+#### Cowell: Sun Jan 3
 
-#### Cowell: Mon Dec 28
+↓ SSW groundswell 1.1–2.3 ft @ 11–13 s, angled, 5–11% clean · sun 7:22 AM–5:04 PM
 
-❓ No full-day wave calculation. Rain is possible at 9 AM and likely by 11 AM. Check actual storm timing before considering water contact.
+| Time | Face | Tide | Break | Wind | Weather | Score |
+|---|---|---|---|---|---|---|
+| 9 AM | 2.1 ft | 4.4 ↘ ▼ | −8 ft❌ | 15 SSE ↓❌ | 51° 🌧️❌ | ❌ shorebreak |
+| 11 AM | 2.1 ft | 2.1 ↘ ▼ | +87 ft | 20 SSE ↓❌ | 57° 🌧️❌ | ❌ blown out |
+| 1 PM | 2.4 ft ▲ | 0.2 ↘ | +151 ft | 23 S ↓❌ | 59° 🌧️❌ | ❌ blown out |
+| 3 PM | 3.7 ft big⚠️ | -0.2 ↗ | +235 ft | 23 S ↓❌ | 59° 🌧️❌ | ❌ blown out |
 
-Both beaches have daylight from 7:20 AM to 4:59 PM PST on Monday. The last daylight cutoff is 4:29 PM. Santa Cruz tide rises from 2.41 ft at 7:23 AM to 4.82 ft at 1:02 PM, then falls toward a 7:59 PM low.
+#### Capitola: Mon Jan 4
+
+❓ Wave coverage ends early. Avoid water contact while the county health advisory remains in effect.
+
+#### Cowell: Mon Jan 4
+
+❓ Wave coverage ends early. Rain is likely at 9 AM and possible through the afternoon. Check when the last storm ended before considering water contact.
+
+At both beaches, Monday’s daylight runs from about 7:22 AM to 5:05 PM PST. Finish by about 4:35 PM. The Santa Cruz tide falls from a 5.63 ft high at 7:21 AM to a −0.47 ft low at 2:58 PM, then rises toward a 3.54 ft high at 10:09 PM.
 
 ## Skydiving
 
 ### Bottom Line
 
-**Sunday, December 27 at 9 or 11 AM** looks smoothest. Rain rules out every Friday and Saturday sample. Monday’s only dry sample is 9 AM, when the dropzone is normally closed.
+**Saturday, January 2 at 1 PM PST** looks best, with 3 PM a gustier backup in ECMWF. Rain puts every Friday, Sunday and Monday sample on hold.
 
 ### Daily Tables
 
 Wind and gusts in mph, rain in mm; the arrow points where the wind comes from, roughly your heading on final. Weather is air °F with the sky: ☀️ sunny, 🌤️ mostly sunny, ⛅ partly sunny, 🌥️ mostly cloudy, ☁️ cloudy, 🌧️ rain. Go: ✅ wind 11 or less, ⚠️ 12 up to the limit, ❌ over the limit or any rain. Gusts never change Go: ⚠️ gusty means gusts 17+ or 9+ above the wind, ❌ rough means 25+ or 15+ above; (+N) is that gap when it reaches 9.
 
-#### Fri Dec 25
+#### Fri Jan 1
 
-sun 7:19 AM–4:53 PM · licensed limit 20 mph
-
-| Time | Wind | Gust | Weather | Rain | Go |
-|---|---|---|---|---|---|
-| 9 AM | ↘ 12 SE | 24 (+12)⚠️ | 46° 🌧️ | 4.826❌ | ❌ |
-| 11 AM | ↘ 9 SE | 21 (+12)⚠️ | 48° 🌧️ | 0.254❌ | ❌ |
-| 1 PM | ↘ 8 ESE | 17 (+9)⚠️ | 52° 🌧️ | 0.254❌ | ❌ |
-| 3 PM | ↘ 8 ESE | 17 (+9)⚠️ | 53° 🌧️ | 0.254❌ | ❌ |
-
-#### Sat Dec 26
-
-sun 7:19 AM–4:54 PM · licensed limit 20 mph
+sun 7:21 AM–4:58 PM · licensed limit 20 mph
 
 | Time | Wind | Gust | Weather | Rain | Go |
 |---|---|---|---|---|---|
-| 9 AM | ↘ 14 SE | 29 (+15)❌ | 48° 🌧️ | 1.016❌ | ❌ |
-| 11 AM | ↘ 15 SE | 32 (+17)❌ | 52° 🌧️ | 1.27❌ | ❌ |
-| 1 PM | ↓ 16 S | 33 (+17)❌ | 56° 🌧️ | 1.27❌ | ❌ |
-| 3 PM | ↓ 16 S | 33 (+17)❌ | 56° 🌧️ | 1.27❌ | ❌ |
+| 9 AM | → 12 E | 26 (+14)❌ | 48° 🌧️ | 6.35❌ | ❌ |
+| 11 AM | ↘ 9 SE | 22 (+13)⚠️ | 48° 🌧️ | 3.81❌ | ❌ |
+| 1 PM | ↗ 9 ENE | 21 (+12)⚠️ | 50° 🌧️ | 3.81❌ | ❌ |
+| 3 PM | ↗ 9 ENE | 21 (+12)⚠️ | 51° 🌧️ | 3.81❌ | ❌ |
 
-#### Sun Dec 27
+#### Sat Jan 2
 
-sun 7:20 AM–4:54 PM · licensed limit 20 mph
-
-| Time | Wind | Gust | Weather | Rain | Go |
-|---|---|---|---|---|---|
-| 9 AM | ← 3 W | 8 | 45° ⛅ | 0 | ✅ |
-| 11 AM | ↖ 3 NW | 10 | 49° ⛅ | 0 | ✅ |
-| 1 PM | ↑ 3 NNW | 12 (+9)⚠️ | 53° ⛅ | 0 | ✅ |
-| 3 PM | ↑ 3 NNW | 12 (+9)⚠️ | 54° ⛅ | 0 | ✅ |
-
-#### Mon Dec 28
-
-sun 7:20 AM–4:55 PM · licensed limit 20 mph
+sun 7:21 AM–4:59 PM · licensed limit 20 mph
 
 | Time | Wind | Gust | Weather | Rain | Go |
 |---|---|---|---|---|---|
-| 9 AM | ↘ 3 SE | 10 | 43° 🌥️ | 0 | ✅ |
-| 11 AM | ↘ 6 SE | 17 (+11)⚠️ | 47° 🌧️ | 0.762❌ | ❌ |
-| 1 PM | ↘ 7 SE | 17 (+10)⚠️ | 50° 🌧️ | 0.762❌ | ❌ |
-| 3 PM | ↘ 7 SE | 17 (+10)⚠️ | 51° 🌧️ | 0.762❌ | ❌ |
+| 9 AM | ← 8 W | 21 (+13)⚠️ | 47° 🌤️ | 0 | ✅ |
+| 11 AM | ← 8 W | 18 (+10)⚠️ | 51° 🌤️ | 0 | ✅ |
+| 1 PM | ← 7 W | 17 (+10)⚠️ | 54° 🌤️ | 0 | ✅ |
+| 3 PM | ← 7 W | 17 (+10)⚠️ | 55° 🌤️ | 0 | ✅ |
+
+#### Sun Jan 3
+
+sun 7:21 AM–5 PM · licensed limit 20 mph
+
+| Time | Wind | Gust | Weather | Rain | Go |
+|---|---|---|---|---|---|
+| 9 AM | ↘ 17 SE | 31 (+14)❌ | 45° 🌧️ | 0.508❌ | ❌ |
+| 11 AM | ↘ 20 SE | 35 (+15)❌ | 49° 🌧️ | 6.35❌ | ❌ |
+| 1 PM | ↘ 21 SE | 35 (+14)❌ | 52° 🌧️ | 6.35❌ | ❌ |
+| 3 PM | ↘ 21 SE | 35 (+14)❌ | 52° 🌧️ | 6.35❌ | ❌ |
+
+#### Mon Jan 4
+
+sun 7:21 AM–5 PM · licensed limit 20 mph
+
+| Time | Wind | Gust | Weather | Rain | Go |
+|---|---|---|---|---|---|
+| 9 AM | ↓ 6 SSE | 15 (+9)⚠️ | 48° 🌧️ | 2.032❌ | ❌ |
+| 11 AM | ↓ 6 SSE | 14 | 52° 🌧️ | 0.254❌ | ❌ |
+| 1 PM | ↓ 5 S | 13 | 54° 🌧️ | 0.254❌ | ❌ |
+| 3 PM | ↓ 5 S | 13 | 55° 🌧️ | 0.254❌ | ❌ |
 
 ## Safety
 
-[Santa Cruz County](https://www.scceh.com/NewHome/Programs/WaterResources/SurfaceWaterStewardship/WaterQualityMonitoring/BeachWaterBodyAdvisories.aspx) updated its page December 15 using December 14 testing. The routine alert lists Mitchells Cove Beach. A separate notice says **Capitola Beach is open but the E. coli O157 health advisory remains in effect**. Avoid water contact across Capitola. Cowell is absent from the routine list, but those samples predate the forecast storm.
+The [NWS Santa Cruz surf-zone bulletin](https://forecast.weather.gov/product.php?site=MTR&issuedby=MTR&product=SRF&format=CI&version=1&glossary=0) issued at 4:35 AM PST December 29 and the point alerts cover both beaches. A [High Surf Advisory](https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.c00c316dc779a7704ba82e5286a017e48fea4fb4.002.4) becomes a [High Surf Warning](https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.c00c316dc779a7704ba82e5286a017e48fea4fb4.002.3) at 10 AM Thursday, December 31. The warning and [Coastal Flood Advisory](https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.c00c316dc779a7704ba82e5286a017e48fea4fb4.002.2) run through **10 AM Friday, January 1**. Stay out of the water and off piers and jetties. Rising water can cut off exits, especially at narrow Capitola. A [Flood Watch](https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.63c75ec0bcfc91e42bb086137b22c213d6163d57.001.1) continues until 4 AM Saturday, January 2. Avoid flooded roads. The [High Wind Warning](https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.6aab1ac7145e9a328067c60c92442e2b9d341a6d.001.1) ends December 30 at 1 AM, before the forecast period.
 
-Avoid ocean contact for **at least 72 hours after a storm**. If significant rain ends Saturday, the earliest reconsideration is the same time Tuesday, December 29. Later storms restart the wait. Check new postings even after 72 hours. Stay clear of the permanently posted Neary Lagoon outfall at Cowell and Soquel Creek mouth at Capitola. No current local domoic-acid caution was listed.
+[Santa Cruz County](https://www.scceh.com/NewHome/Programs/WaterResources/SurfaceWaterStewardship/WaterQualityMonitoring/BeachWaterBodyAdvisories.aspx) last updated its page December 15 using December 14 samples. The routine alert lists Mitchells Cove. The separate November 17 notice keeps **Capitola’s E. coli O157 advisory** in force despite the beach reopening. Cowell’s absence from the routine list gives little reassurance after new rain. No beach-specific domoic acid caution was listed.
 
-The [NWS Santa Cruz surf-zone bulletin](https://forecast.weather.gov/product.php?site=MTR&issuedby=MTR&product=SRF&format=CI&version=1&glossary=0) issued December 22 at 4:35 AM PST distinguishes two hazards. The Beach Hazards Statement for sneaker waves and strong rip currents ends Thursday, December 24 at 3 AM. The **Coastal Flood Advisory runs through Saturday, December 26 at 3 PM**. The combined notice advises staying out of hazardous surf and off jetties, piers and rocks. Flooding can cut off exits near high tide, especially on Capitola’s narrow beach. Stay away from flooded access roads. The tide table excludes storm surge.
-
-Neither an instructor nor a long distance to shore makes these waves safe for a beginner. Avoid lightning, crowded takeoffs and loose boards. At Cowell, crossed peaks near Lighthouse Point can be hard to read. Inspect the middle or wharf side from a safe vantage point if conditions improve.
+**Avoid ocean contact for 72 hours after the last storm.** If rain ends Sunday afternoon, wait until at least Wednesday afternoon, January 6. Later rain restarts the clock. Keep clear of the permanently posted Neary Lagoon outfall at Cowell and Soquel Creek mouth at Capitola. Avoid lightning, rocks and crowded takeoffs. If conditions improve, check Cowell’s middle or wharf side for softer waves away from the crossed peaks near Lighthouse Point.
 
 ## Sources
 
-- Surf: `Capitola Cowell Surf Forecast 20261225 - 20261228 Summary.md` - generated December 22, 2026.
-- Skydiving: `Skydive California Forecast 20261225 - 20261228 Summary.md` - generated December 22, 2026.
+- Surf: `Capitola Cowell Surf Forecast 20270101 - 20270104 Summary.md` - generated December 29, 2026.
+- Skydiving: `Skydive California Forecast 20270101 - 20270104 Summary.md` - generated December 29, 2026.
