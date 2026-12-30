@@ -49,7 +49,7 @@ Use the exact source post title and exact source comment text. Do not summarize,
 
 Encode straight double quotes as `&#34;`, apostrophes as `&#39;`, literal three-period sequences as `&#46;&#46;&#46;`, and each hyphen in runs of two or more as `&#45;` in quoted titles and comments so Hugo preserves source punctuation. Escape Markdown formatting characters in displayed usernames, including literal underscores, so Hugo preserves the exact source username.
 
-For comments with consecutive spaces, wrap the exact text in `<span style="white-space: pre-wrap">...</span>` inside the Markdown link. Insert `<wbr>` between adjacent ordinary spaces (e.g. `a <wbr> b`). Hugo’s minifier collapses them even with `pre-wrap` or `&#32;`.
+When the source browser’s `innerText` preserves leading or consecutive spaces in a username or comment, wrap the text in `<span style="white-space: pre-wrap">...</span>` (inside the link for linked comments). Insert `<wbr>` between adjacent ordinary spaces and before the first leading space (e.g. `<wbr> <wbr> name`). Otherwise `hugo --minify` strips the first leading space and collapses runs even with `pre-wrap` or `&#32;`.
 
 Build locally with `hugo --minify`. Compare browser `innerText` for usernames and links against the source, including `<br>` line breaks and consecutive spaces. Repeat on both live pages before notifying.
 
